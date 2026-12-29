@@ -1,2 +1,8 @@
-# axiom-console-144
-Ryan Vo | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+# axiom-console-144 — Ryan Vo
+
+Current version: `1.0.0`.
+
+> Work in progress. This checkpoint may be incomplete or fail tests. See PLAN.md and STATUS.md before use.
+
+
+Maintainer: Ryan Vo <ryandtvo@gmail.com>
